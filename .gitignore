@@ -1,0 +1,8 @@
+# 학습된 최종 모델 (110MB) — GitHub 100MB 제한 초과로 제외
+final_pipeline.pkl
+*.pkl
+# 원본 학습/테스트 데이터 (대용량) — 제외 (submission 결과 CSV는 포함)
+train.csv
+public_test.csv
+__pycache__/
+.ipynb_checkpoints/
